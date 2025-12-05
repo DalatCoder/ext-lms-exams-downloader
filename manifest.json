@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "LMS Table Downloader",
+  "version": "1.0",
+  "description": "Phát hiện table trên trang và tải mã HTML của nó.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LMS Table Downloader"
+  },
+  "host_permissions": ["<all_urls>"]
+}
